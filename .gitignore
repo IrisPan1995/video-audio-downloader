@@ -1,0 +1,29 @@
+# Python 相关
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 其他虚拟环境命名
+env/
+.venv/
+
+# Mac 系统文件
+.DS_Store
+
+# 下载的视频/音频文件（太大，不传）
+*.mp4
+*.m4a
+*.webm
+*.mkv
+*.part
+
+# cookies 文件（敏感！绝对不能传）
+cookies.txt
+*.cookies
+
+# VS Code 配置
+.vscode/
+
+# 环境变量文件（以后存 API 密钥用）
+.env
